@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JavaScrift</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <script>
+            // valyuta(Dollar, Tenge, Rubl) -->
+            function qosiw(a, b){
+                // a + b = ab
+                console.log(`${a} + ${b} = ${a + b}`)
+            }    
+            let birinshi_san = Number(prompt("Birinshi sandi kiritin"))
+            let ekinshi_san = Number(prompt("Ekinshi sandi kiritin"))
+            let operator = prompt("Birewin tanlan(+, -, *, :)")
+             
+            if (operator === "+"){
+                qosiw(birinshi_san, ekinshi_san)
+            } else if (operator === "-"){
+                aliw(birinshi_san, ekinshi_san)
+            } else if (operator === "*"){
+                kobeytiw(birinshi_san, ekinshi_san)
+            } else if (operator === ":"){
+                boliw(birinshi_san, ekinshi_san)
+            }
+        </script>
+    </body>
+</html>
